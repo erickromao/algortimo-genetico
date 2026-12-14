@@ -1,0 +1,27 @@
+>>>>>> Parâmetros <<<<<<<
+
+-> W = 3000 (Capacidade máxima da mochila/veículo)
+
+-> OBJETOS (ID, PESO, LUCRO)
+Objeto obj1 = new Objeto(1, 400, 200);
+Objeto obj2 = new Objeto(2, 500, 200);
+Objeto obj3 = new Objeto(3, 700, 300);
+Objeto obj4 = new Objeto(4, 900, 400);
+Objeto obj5 = new Objeto(5, 600, 100);
+Objeto obj6 = new Objeto(6, 100, 100);
+Objeto obj7 = new Objeto(7, 600, 5000);
+Objeto obj8 = new Objeto(8, 1000, 300);
+
+-> TAXA DE REPRODUÇÃO = 1 (100%)
+
+-> TAXA DE MUTAÇÃO = 0.05 (5%)
+
+-> TAMANHO DA POPULAÇÃO = 10
+
+-> NÚMERO DE GERAÇÕES = 3
+
+
+>>>> SOLUÇÃO ENCONTRADA (Não é obrigatório ser igual, mas deve ser próximo)
+INDIVÍDUO SOLUÇÃO: X_1,6: [0 1 1 0 0 1 1 1] / Fit:5900.0 / Prob:0.05267857142857143
+Lucro Total = R$5900
+Peso Total = 2900Kg
